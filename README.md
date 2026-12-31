@@ -4,7 +4,7 @@
 
 **a small things, quiet corner for the things i build.**
 
-[visit the website](https://namauser.github.io)
+[visit the website](https://exliekza.github.io/project-shelf/)
 
 </div>
 
