@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo page — exliezz</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap">
+<style>body{margin:0;background:#1A1A1A;color:#F5F5F5;font-family:'Space Grotesk',sans-serif;display:grid;place-items:center;min-height:100vh}main{width:min(440px,90vw);box-sizing:border-box;padding:24px;border:1px solid #343434;border-radius:12px;background:#252525}p,li{color:#A3A3A3;line-height:1.8}a{color:#F5F5F5}</style></head>
+<body><main><p>— Demo page</p><h1></h1><p id="info"></p><ul></ul><a href="index.html">Back to home</a></main>
+<script>
+const q = new URLSearchParams(location.search);
+const view = q.get('view') || 'Demo', project = q.get('p');
+document.querySelector('h1').textContent = project || view;
+document.getElementById('info').textContent = project ? view + ' (placeholder for your real link).' : 'Your ' + view + ' profile will open here once you add the real link.';
+if (project) for (const f of ['README.md', 'index.html']) { const li = document.createElement('li'); li.textContent = f; document.querySelector('ul').append(li); }
+</script></body></html>
