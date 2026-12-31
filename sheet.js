@@ -1,6 +1,6 @@
 (() => {
   const $$ = (q, el = document) => [...el.querySelectorAll(q)];
-  const start = () => { const s = document.createElement('script'); s.src = 'script.js'; document.body.append(s); };
+  const start = () => { const s = document.createElement('script'); s.src = 'script.js'; s.onload = s.onerror = () => document.documentElement.classList.remove('loading'); document.body.append(s); };
   if (!SHEET_ID) return start();
 
   const load = tab => new Promise((ok, fail) => {

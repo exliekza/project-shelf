@@ -9,6 +9,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
 <style>body{margin:0;background:#1A1A1A}a{color:#F5F5F5}a:hover{color:#F5F5F5}</style>
 <style>body{margin:0;background:#1A1A1A}.mobile{display:none}@media(max-width:760px){.desktop{display:none}.mobile{display:block}}</style>
+<style>.loading :is(.desktop,.mobile)>div>div :is(h1,h2,h3,p,a,span,img,mark,strong,button,[role=img]){color:transparent!important;background:#2E2E2E!important;border-color:transparent!important;object-position:-9999px 0;pointer-events:none;animation:sk 1.2s ease-in-out infinite}@keyframes sk{50%{opacity:.45}}@media(prefers-reduced-motion:reduce){.loading *{animation:none!important}}</style>
+<script>document.documentElement.classList.add('loading');setTimeout(()=>document.documentElement.classList.remove('loading'),10000)</script>
 </head>
 <body>
 <div class="desktop">
