@@ -108,7 +108,7 @@
         if (box && shot) {
           const img = document.createElement('img');
           img.src = shot; img.alt = current.nama;
-          img.style.cssText = 'display:block;box-sizing:border-box;width:100%;height:auto;border:1px solid #777;border-radius:12px;box-shadow:0 10px 24px #0006';
+          img.style.cssText = 'display:block;box-sizing:border-box;width:100%;height:auto;border:1px solid #343434;border-radius:12px';
           box.style.height = 'auto';
           box.style.display = 'block';
           box.style.background = 'none';
