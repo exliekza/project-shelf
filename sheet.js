@@ -108,7 +108,11 @@
         if (box && shot) {
           const img = document.createElement('img');
           img.src = shot; img.alt = current.nama;
-          img.style.cssText = 'width:100%;height:100%;object-fit:cover;border-radius:12px';
+          img.style.cssText = 'display:block;box-sizing:border-box;width:100%;height:auto;border:1px solid #777;border-radius:12px;box-shadow:0 10px 24px #0006';
+          box.style.height = 'auto';
+          box.style.display = 'block';
+          box.style.background = 'none';
+          box.nextElementSibling?.remove(); // tiga blok contoh dibuang kalau ada screenshot
           box.replaceChildren(img);
         }
         [['Download .zip', current.zip_url], ['Alternative link', current.alternative_url], ['View on GitHub', current.github_url]].forEach(([label, url]) => {
